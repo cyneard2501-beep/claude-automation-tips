@@ -20,14 +20,26 @@ Web版Claude(claude.ai)で実践できる事務作業の自動化Tipsを毎朝7�
 ### 1. GitHub Pages を有効にする
 リポジトリの Settings → Pages → Source を「Deploy from a branch」、Branch を `main` / `/docs` にして Save。
 
-### 2. LINE公式アカウントを作り、Messaging API を有効にする
-1. [LINE公式アカウントの作成ページ](https://entry.line.biz/start/jp/) からアカウントを作成(無料のコミュニケーションプランでOK)。
-2. [LINE Official Account Manager](https://manager.line.biz/) で作ったアカウントを開き、
-   設定 → Messaging API → 「Messaging APIを利用する」を押す(プロバイダーは新規作成でOK)。
-3. [LINE Developers コンソール](https://developers.line.biz/console/) で同じチャネルを開き、
-   「Messaging API設定」タブの一番下「チャネルアクセストークン(長期)」を発行する。
-4. 同じタブのQRコードを自分のLINEで読み取り、友だち追加する。
-5. (任意)Official Account Manager の応答設定で「応答メッセージ」をオフにしておくと、誤って話しかけたときの自動返信が出ません。
+### 2. LINE公式アカウントを作り、トークンを発行する
+LINEの画面は変わることがあるため、ボタン名が少し違う場合は近いものを選んでください。
+
+**A. LINE公式アカウントを作る**
+1. [ビジネスIDの登録ページ](https://account.line.biz/signup?redirectUri=https://entry.line.biz/form/entry/unverified) を開き、「LINEアカウントで登録」を選ぶ。
+2. 表示されたフォームに、アカウント名(例: Claude自動化Tips)や業種などを入力して作成する。業種は「個人」系の近いものでOK。
+
+**B. Messaging APIを有効にする**
+1. [LINE Official Account Manager](https://manager.line.biz/) を開き、作ったアカウントを選ぶ。
+2. 右上の「設定」→ 左メニューの「Messaging API」→「Messaging APIを利用する」を押す。
+3. 開発者情報(名前・メール)を聞かれたら入力。プロバイダーは「新規作成」で任意の名前(例: 自分の名前)を付ける。後から変更できないので注意。
+4. プライバシーポリシー等のURLは空欄のままでOK。
+
+**C. トークンを発行する**
+1. [LINE Developers コンソール](https://developers.line.biz/console/) を開き、Bで作ったプロバイダー → アカウント名のチャネルを開く。
+2. 「Messaging API設定」タブを開き、一番下までスクロール。
+3. 「チャネルアクセストークン(長期)」の「発行」を押す。表示された長い文字列がトークン。
+
+**D. 友だち追加する**
+同じ「Messaging API設定」タブの上の方にあるQRコードを、スマホのLINEで読み取って友だち追加する。
 
 ### 3. トークンを登録する(チャットやリポジトリには貼らない)
 Claude Code の Environment 設定の Environment variables に以下を登録します。
