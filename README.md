@@ -1,6 +1,6 @@
 # Claude自動化Tips 毎朝配信
 
-Web版Claude(claude.ai)で実践できる事務作業の自動化Tipsを毎朝7時(日本時間)に5つ調べ、
+Claudeで実践できる高度な事務作業の自動化Tipsと、生成AIの最新ニュースを毎朝7時(日本時間)に5件ずつ調べ、
 要約をLINEに投稿します。各Tipsの詳しい手順は GitHub Pages で公開します。
 
 - 手順ページ: https://cyneard2501-beep.github.io/claude-automation-tips/

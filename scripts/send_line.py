@@ -8,6 +8,7 @@
 必要な環境変数:
     LINE_CHANNEL_ACCESS_TOKEN  Messaging APIチャネルの「チャネルアクセストークン(長期)」
 
+メッセージファイル中の「-----MESSAGE-----」だけの行で区切ると、別々の吹き出しとして送る(最大5つ)。
 送信先はブロードキャスト(友だち追加している全員)。自分だけが友だちなら自分にだけ届く。
 """
 import argparse
@@ -20,6 +21,7 @@ import urllib.request
 BROADCAST_URL = "https://api.line.me/v2/bot/message/broadcast"
 MAX_TEXT_LEN = 5000  # LINEのテキストメッセージ1通あたりの上限
 MAX_MESSAGES = 5     # 1リクエストで送れるメッセージ数の上限
+SEPARATOR = "-----MESSAGE-----"  # この行で区切ると、別々の吹き出しとして送る
 
 
 def split_text(text: str) -> list[str]:
@@ -37,7 +39,7 @@ def split_text(text: str) -> list[str]:
             current = para[:MAX_TEXT_LEN]
     if current:
         chunks.append(current)
-    return chunks[:MAX_MESSAGES]
+    return chunks
 
 
 def main() -> int:
@@ -52,7 +54,13 @@ def main() -> int:
         print("エラー: メッセージが空です。", file=sys.stderr)
         return 1
 
-    chunks = split_text(text)
+    chunks = []
+    for part in text.split(SEPARATOR):
+        if part.strip():
+            chunks.extend(split_text(part.strip()))
+    if len(chunks) > MAX_MESSAGES:
+        print(f"警告: 吹き出しが{len(chunks)}個あり、先頭{MAX_MESSAGES}個だけ送ります。", file=sys.stderr)
+        chunks = chunks[:MAX_MESSAGES]
     if args.dry_run:
         for i, c in enumerate(chunks, 1):
             print(f"--- message {i} ({len(c)}文字) ---\n{c}\n")
