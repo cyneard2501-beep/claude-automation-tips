@@ -1,0 +1,45 @@
+📌 Claude高度自動化Tips(12/19)
+
+① Coworkで支店別売上CSVを統合し月次Excelレポートを自動作成【難易度: 上級】
+Cowork+自作Skill+スケジュールタスク。列名・文字コードのゆれを吸収し、数式つき集計・前月比・要確認リストまで。半日→1時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-19/tip-1.html
+
+② Claude in Chromeで入札・公募サイトを毎朝巡回【難易度: 上級】
+RSSのないサイトを自動で巡回し、業種・地域・締切の自社条件で判定。Gmailに共有メールの下書きまで。40分→10分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-19/tip-2.html
+
+③ 入社手続きSkill+Gmail・カレンダー・ドライブで入社準備を一括作成【難易度: 上級】
+案内メール下書き・オリエンの仮予定・提出書類表を社内ルール通りに。1人90分→20分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-19/tip-3.html
+
+④ Artifactsで見積書作成アプリ【難易度: 中級】
+依頼文の読み取りはClaude、金額計算はプログラムで。単価マスタ・印刷・履歴つき。1件20分→5分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-19/tip-4.html
+
+⑤ Claude Codeで取引先マスタの重複・表記ゆれを名寄せ【難易度: 上級】
+処理をスクリプトとして残し、毎回同じルールで再実行。判断が必要な組は確認リストに。5,000件で3日→半日程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-19/tip-5.html
+-----MESSAGE-----
+📰 生成AI最新ニュース(12/19)
+
+① Thinking Machines、聞きながら話すリアルタイムAIを限定公開(TechCrunch)
+音声・映像・画面共有を同時に扱い、作業は裏のエージェントに渡す。音声指標でGemini 4 Liveを僅差で上回る(同社発表)。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-19/news-1.html
+
+② Physical Intelligence、ロボット基盤モデル「π1」(公式ブログ)
+動作を中心に事前学習し、ロボットが続けられる作業の長さが39秒→7分弱に。機種を問わない汎用ロボットAIへ前進。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-19/news-2.html
+
+③ Anthropic「Quick Write」公開(Claude公式)
+どのアプリでも声で文章を下書き。音声で資料作成などの作業依頼も可能に。音声入力は60言語対応。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-19/news-3.html
+
+④ Google、医療データを横断検索できる軽量オープンモデル(Google公式)
+画像・カルテ・遺伝子データを1つのモデルで検索。200MB未満からオフラインで動き、機密データを外に出さずに使える。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-19/news-4.html
+
+⑤ AIエージェントの「スキル」に新攻撃手法(The Hacker News)
+放置された参照先を乗っ取る「rotsquatting」。実験で大企業のエージェントが48時間で20万回超ダウンロード。導入前の中身確認が重要に。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-19/news-5.html
+
+一覧: https://cyneard2501-beep.github.io/claude-automation-tips/
