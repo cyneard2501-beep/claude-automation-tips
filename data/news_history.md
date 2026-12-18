@@ -1,2 +1,3 @@
 # ニュース配信履歴(重複防止用)
 
+- 2026-12-18: Gemini Titanium発表(https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) / Mistral Flash 5・Nano公開(https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/) / Claude Conjectures(https://www.anthropic.com/conjectures) / GPT-6.3 Astraが楕円曲線暗号の理論的攻撃に貢献(https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/) / ReplitがCline買収(https://www.unite.ai/replit-acquires-cline-to-expand-enterprise-ai-deployment-options/)

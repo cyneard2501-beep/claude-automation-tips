@@ -1,23 +1,45 @@
-📌 Claude自動化Tips(12/18)
+📌 Claude高度自動化Tips(12/18)
 
-① Gmailの未読から「今日やることリスト」と返信下書き
-Gmailコネクタで未読メールを読ませ、優先度別のToDoと返信の下書きを一度に作成。朝のメール処理が30分→10分程度に。
+① 請求書メールを毎朝自動チェックし支払予定表を作成【難易度: 上級】
+Gmail+ドライブ+自作Skill+スケジュールタスク。振込先変更・税額ずれ等を自社基準で点検し、要確認だけを通知。週2時間→30分程度。
 ▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-18/tip-1.html
 
-② カレンダーから複数人の空き時間を探して日程調整
-Googleカレンダーコネクタで全員の空き枠を検索し、候補日メールの文面まで作成。調整1件15分→3分程度に。
+② Gmail×カレンダー×ドライブ横断で週次案件レポート【難易度: 中級】
+3つのコネクタを突き合わせ、「2週間連絡なし」などの停滞案件まで自動判定。毎週月曜に自動作成、90分→15分程度。
 ▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-18/tip-2.html
 
-③ Projectsに社内FAQを入れて問い合わせ回答の下書き係に
-規程やFAQを入れたプロジェクトに問い合わせ文を貼るだけで、根拠付きの回答下書きが出てきます。無料プランでも可。
+③ Artifactsで備品・申請管理アプリを作りチームで共有【難易度: 中級】
+共有ストレージ+アプリ内のClaude呼び出しで、自由記述の申請を自動分類。受付・転記・集計が月4時間→1時間程度に。
 ▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-18/tip-3.html
 
-④ 領収書の写真・PDFから経費精算Excelを自動作成
-領収書を添付するだけで日付・金額・勘定科目入りのExcelに。読めない箇所は「要確認」で色付け。
+④ Projects+自作Skillで契約書の一次チェックを標準化【難易度: 上級】
+ひな形・規程をナレッジに、審査基準をSkillに。条項別のチェック表と修正案を毎回同じ品質で。1本60分→20分程度。
 ▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-18/tip-4.html
 
-⑤ Skillsで「わが社の議事録フォーマット」を定型化
-議事録の様式をスキルとして一度登録すれば、メモを貼るだけで毎回同じ形式の議事録に。
+⑤ Claude in Chromeで勤怠の打刻漏れを毎週チェック【難易度: 上級】
+API連携のない社内Webシステムを巡回し、対象者一覧とGmailの確認メール下書きまで作成。送信は人が確認して実施。
 ▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-18/tip-5.html
+-----MESSAGE-----
+📰 生成AI最新ニュース(12/18)
 
-一覧: https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-18/
+① Google DeepMind、サイバー防御特化モデル「Gemini Titanium」発表(Google公式ブログ)
+脆弱性発見からパッチ作成まで担う専用モデル。Chromeで未知の脆弱性140件を発見。悪用防止のため審査済み組織に限定提供。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-18/news-1.html
+
+② Mistral、オープンウェイト新モデル「Flash 5」「Nano」公開(TechCrunch)
+NanoはGPU1枚で動き、Claude Haiku 5.5並みと主張。データを外に出さず使える欧州発の選択肢が強化。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-18/news-2.html
+
+③ Anthropic、AI生成の生物学仮説集「Claude Conjectures」公開(Anthropic公式)
+Claudeが生んだ数百件の未検証仮説を公開し、検証する研究者に総額最大1億ドルを助成。AIが「問いを立てる」段階へ。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-18/news-3.html
+
+④ GPT-6.3 Astra、楕円曲線暗号への理論的攻撃手法の構築に貢献(The Decoder)
+実用的な脅威ではないが、AIが高度な数学研究の中核を担い始めた例。研究者とOpenAIは耐量子暗号への移行を呼びかけ。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-18/news-4.html
+
+⑤ Replit、AIコーディングエージェント「Cline」を買収(Unite.AI)
+企業の自社環境でAIエージェントを動かす技術を獲得。「動かし方」の改良だけでスコアが77.5%→88.8%に上がった例も公表。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-18/news-5.html
+
+一覧: https://cyneard2501-beep.github.io/claude-automation-tips/
