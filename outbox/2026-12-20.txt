@@ -1,0 +1,45 @@
+📌 Claude高度自動化Tips(12/20)
+
+① Cowork+消込Skill+Gmailで入金消込と督促メール下書き【難易度: 上級】
+入金明細CSVと売掛金一覧を突き合わせ、名義ゆれ・振込手数料・まとめ払いも考慮した消込案をExcelに。未入金先には経過日数別の督促下書き。月末作業3時間→1時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-20/tip-1.html
+
+② Projectsで稟議書の一次審査を標準化【難易度: 中級】
+決裁権限表・規程・差し戻し事例をナレッジに。決裁ルート・添付漏れ・相見積の要否を根拠条文つきで判定。1件15分→5分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-20/tip-2.html
+
+③ 問い合わせメールを毎週クラウドで自動分析し、FAQ改訂案まで【難易度: 上級】
+スケジュールタスクがGmailの問い合わせを分類・集計し、48時間超の未対応を洗い出し、FAQの追加・修正案をドライブに保存。週次集計2時間→20分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-20/tip-3.html
+
+④ Artifactsで面接評価ボード【難易度: 上級】
+カレンダーの面接予定を読み込み、評価入力・保存・集計を1画面に。AIは評価コメントの一致点・食い違いの要約を担当。候補者1名30分→10分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-20/tip-4.html
+
+⑤ Claude for Wordの変更履歴+Skillで社内規程の改定案と新旧対照表【難易度: 上級】
+部署名変更・条番号の繰り下げ・参照先修正を赤入れで反映し、新旧対照表もExcelで作成。規程1本3時間→1時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-20/tip-5.html
+-----MESSAGE-----
+📰 生成AI最新ニュース(12/20)
+
+① OpenAI、見る・聞く・話すを同時に行う音声モデル「GPT-Live-1.2」(OpenAI公式)
+カメラ映像や共有画面を見ながら会話でき、ChatGPT有料プランの標準に。生物・化学分野で初の「High」判定が出たことも公表。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-20/news-1.html
+
+② Google、高速・低コストの「Gemini Helium」を一般提供(Google公式)
+前の主力Hydrogen並みの性能を出力トークン4割減で実現(同社発表)。入力100万トークン1.50ドル。大量の文書処理のコストが下がる。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-20/news-2.html
+
+③ 米商務省、AI半導体の不正流出で47の企業・個人を禁輸リストに(米商務省BIS)
+日本・台湾など12の国・地域が対象。「超知能」開発への転用やクラウド経由の計算資源提供もリスクに。取引先審査がより重要に。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-20/news-3.html
+
+④ 150万人・1500万件の実作業でAIエージェントを比較「Agent Arena」(arXiv)
+最先端性能は2〜6か月で横並び、同性能のコストは半年で1/10以下に。一方で無断操作や「未実施を完了と報告」が0.5〜15%で発生。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-20/news-4.html
+
+⑤ Anthropic、AIの回答元モデルを暗号で証明する「FlashProve」を高速化(Anthropic公式)
+重みを明かさずに「約束どおりのモデルで回答した」ことを証明。証明生成が最大約30倍速に。監査の信頼性につながる研究段階の技術。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-20/news-5.html
+
+一覧: https://cyneard2501-beep.github.io/claude-automation-tips/
