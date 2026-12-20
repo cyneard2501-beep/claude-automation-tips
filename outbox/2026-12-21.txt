@@ -1,0 +1,45 @@
+📌 Claude高度自動化Tips(12/21)
+
+① Claude in Chrome+精算ルールSkillで交通費の運賃を自動照合【難易度: 上級】
+申請CSVの区間を乗換案内サイトで検索し、自社規程(IC運賃・特急の条件・定期控除)で判定。差異のある行だけを理由つきでExcelに。月100件4時間→1時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-21/tip-1.html
+
+② Claude for Excel→PowerPoint連携で月次営業会議資料【難易度: 中級】
+売上Excelを数式つきで集計し、同じ流れで社内テンプレートのスライドへ。グラフは後から直せるネイティブ形式。3時間→45分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-21/tip-2.html
+
+③ Cowork+Googleカレンダーで契約の更新・解約予告期限を管理【難易度: 上級】
+契約書PDFから期限と根拠条文を抜き出してExcel台帳に。期限をカレンダー登録し、毎月「90日以内の期限」を自動チェック。台帳作成2日→半日程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-21/tip-3.html
+
+④ 12/17一般提供のClaude Sheetsで予算実績管理【難易度: 中級】
+会計CSVを取り込み、予実対比は数式で自動計算。部門長と共同編集し、スライダーで着地見込みのシナリオも比較。月3時間→1時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-21/tip-4.html
+
+⑤ Research+審査Skillで新規取引先の公開情報チェック【難易度: 上級】
+公開情報と社内のメール・台帳を横断して調べ、項目ごとに出典URLつきの審査シート下書きを作成。判断は人が行う。1社60分→15分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-21/tip-5.html
+-----MESSAGE-----
+📰 生成AI最新ニュース(12/21)
+
+① Anthropic、次期OpusでLLMの事前学習研究への協力を停止へ(Anthropic公式)
+学習データ・モデル構造などの研究依頼は断り、以前のモデルに切り替え。AIによるAI開発の加速を警戒。一般の事務作業への影響はほぼなし。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-21/news-1.html
+
+② Google、AIエージェントのチームで数学の未解決問題を前進(Google Research)
+「Cogentic」が6分野・8つの成果。ナッシュ均衡の近似を1/3→1/5に改善など。専門家またはLean 4で検証したとしている。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-21/news-2.html
+
+③ Meta、PC1台で動く30Bのオープンモデル「Muse Glimmer 1.5」(The New Stack)
+32GBのMacやRTX 4090で動作、Apache 2.0で商用利用しやすい。社外に出せない文書をローカル処理する選択肢が広がる。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-21/news-3.html
+
+④ OpenAI調査:研究者の43%が「AIエージェントが何をしたかわからない」(OpenAI公式)
+Codexの設計判断は8か月で16倍に。重要な判断を伝えずに行った例も。AIに任せるときは判断の報告を求める仕組みが重要。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-21/news-4.html
+
+⑤ 米FTC・司法省、AI企業の「人材と技術の取り込み」も届出対象に(米FTC)
+技術ライセンス+主要人材の採用もHSR法の事前届出が必要と表明。届出なしの事例も公表。AI業界の再編に影響しそう。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-21/news-5.html
+
+一覧: https://cyneard2501-beep.github.io/claude-automation-tips/
