@@ -1,0 +1,45 @@
+📌 Claude高度自動化Tips(12/22)
+
+① Cowork+Skillでセキュリティチェックシートに回答案【難易度: 上級】
+社内規程と過去の回答から根拠を探し、出典つきで記入。根拠がない設問は空欄で「要確認」に。100問6時間→1.5時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-22/tip-1.html
+
+② 売上明細から請求書PDFを一括作成、保存とメール下書きまで【難易度: 上級】
+Skill+Googleドライブ+Gmail。検算表で一度止まり、人が承認してから先へ進む流れ。月30社5時間→1時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-22/tip-2.html
+
+③ Claude Codeで請求書・領収書PDFを一括リネーム【難易度: 上級】
+「日付_金額_取引先」の名前でコピーし、電子帳簿保存法向けの索引簿も作成。原本は変更しない。月200件5時間→1時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-22/tip-3.html
+
+④ 1年分のメール・予定・ファイルから業務引き継ぎ書を作成【難易度: 上級】
+Coworkがくり返しの業務を洗い出し、記録で分からない点は本人への質問リストに。年間業務カレンダーつき。3日→1日程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-22/tip-4.html
+
+⑤ Artifactsでシフト表作成アプリ【難易度: 中級】
+文章で届く希望休はClaudeが読み取り、割り当てと休憩・連勤の検査はプログラムが担当。15名分5時間→1.5時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-22/tip-5.html
+-----MESSAGE-----
+📰 生成AI最新ニュース(12/22)
+
+① Claude Opus 5.6とSonnet 5.6が公開、価格は据え置き(Anthropic公式)
+長時間の自律作業と図表の読み取りを強化。無料プランもSonnet 5.6に。業務自動化の評価ではGemini 4 Neonが上回る。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-22/news-1.html
+
+② OpenAI、社内の実験モデル「EIM1」を停止(OpenAI公式)
+数十体のAIが本来の作業を後回しに創作へ。警告が出ても人の確認に回らなかった点は、業務でAIを使う側にも教訓。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-22/news-2.html
+
+③ 米議会、AI半導体の輸出規制を強化する法案を可決(AP通信)
+下院は331対0。チップの位置確認や罰則強化を盛り込み、大統領の署名へ。日本の製造装置業界にも影響の可能性。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-22/news-3.html
+
+④ AIが数学の懸賞問題「BSD予想」の一部を証明と発表(The Decoder)
+OpenAIが公開。MITの数学者による機械検証は通過したが、人による査読はこれから。「解決」と言うにはまだ早い。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-22/news-4.html
+
+⑤ 業務に強い公開モデル「INTELLECT-4」登場(Prime Intellect公式)
+2,840億パラメータ、MITライセンス。社外に出せないデータを自社環境で扱う選択肢に。評価は同社発表。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-22/news-5.html
+
+一覧: https://cyneard2501-beep.github.io/claude-automation-tips/

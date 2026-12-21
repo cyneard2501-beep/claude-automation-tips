@@ -5,3 +5,4 @@
 - 2026-12-19: Coworkで支店別売上CSVを統合し月次Excelレポート(Cowork+Skill+定期実行) / Claude in Chromeで入札・公募サイトを毎朝巡回 / 入社手続きSkill+Gmail・カレンダー・ドライブで入社準備を一括作成 / Artifactsで見積書作成アプリ / Claude Codeで取引先マスタの名寄せ
 - 2026-12-20: Cowork+消込Skill+Gmailで入金消込と督促メール下書き / Projectsで稟議書の一次審査を標準化 / クラウド定期実行で問い合わせメールの週次分析とFAQ改訂案 / Artifactsで面接評価ボード(カレンダー連携+AI要約) / Claude for Wordの変更履歴+Skillで社内規程の改定案と新旧対照表
 - 2026-12-21: Claude in Chrome+精算ルールSkillで交通費の運賃照合と差異一覧 / Claude for Excel→PowerPoint連携+Skillで月次営業会議資料 / Cowork+契約台帳Skill+Googleカレンダーで更新・解約予告期限の管理 / Claude Sheetsで部門別予算実績の共同編集と着地シナリオ / Research+取引先審査Skillで新規取引先の公開情報チェック
+- 2026-12-22: Cowork+回答ナレッジSkillでセキュリティチェックシートの回答案 / 売上明細から請求書PDF一括作成+ドライブ保存+Gmail下書き / Claude Codeで電子取引PDFの一括リネームと索引簿(電子帳簿保存法) / Cowork+Gmail・カレンダー・ドライブで業務引き継ぎ書と年間業務カレンダー / Artifactsでシフト表作成アプリ
