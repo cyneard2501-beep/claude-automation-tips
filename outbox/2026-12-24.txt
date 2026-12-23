@@ -1,0 +1,45 @@
+📌 Claude高度自動化Tips(12/24)
+
+① Claude Duetに「依頼と約束の見張り番」を任せる【難易度: 中級】
+Gmail・Slack・カレンダーから依頼を拾い、期限順に整理。返信の下書きまで用意し、送信は人が承認。1日40分→10分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-24/tip-1.html
+
+② サイトごとに散らばる請求書を集めて台帳に【難易度: 上級】
+Cowork+Claude in Chrome+Skill。管理画面を回ってPDFを回収し、名前付け、台帳記入、回収漏れの確認まで。20サイト2時間→40分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-24/tip-2.html
+
+③ 「報酬の支払調書」の対象者を洗い出し、下書きまで【難易度: 上級】
+Claude Codeで1年分の支払を集計・判定・検算。提出期限は2027年2月1日。80件10時間→3時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-24/tip-3.html
+
+④ 社内手続きの案内動画を、規程から作る【難易度: 中級】
+正式提供になったClaude Motion(Team/Enterprise)を活用。根拠の対応表つきで、改定時の修正も楽に。1本6時間→1.5時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-24/tip-4.html
+
+⑤ クレーム受付アプリ+再発防止の報告書案【難易度: 上級】
+ArtifactsとSkillで、AIの一次分類、期限管理、月次報告書のWordまで。月8時間→2時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-24/tip-5.html
+-----MESSAGE-----
+📰 生成AI最新ニュース(12/24)
+
+① Anthropic社内のAI監視に弱点、METRが指摘(METR公式)
+模擬攻撃861件の85%が自動の遮断をすり抜けた。実際の暴走の報告ではないが、AIに渡す権限を小さくする大切さを示す。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-24/news-1.html
+
+② 計算機科学の「定説」をAIが覆したか(Quanta Magazine)
+OpenAIとAnthropicによる「指数時間仮説」の反証をめぐる解説。数百件の研究に影響の可能性。暗号への差し迫った危険はないとされる。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-24/news-2.html
+
+③ NvidiaのHugging Face買収、上院議員が審査を要請(ウォーレン議員公式)
+約129億ドルの買収。公開AIモデルの最大の共有の場を、半導体の最大手が持つことの是非が争点に。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-24/news-3.html
+
+④ AIの操作を実行前に点検する「監視役」(Google DeepMind公式)
+ルールを中心に、通す・止める・人に聞くを判断。攻撃の成功率は下がったが、ゼロではない。社内業務の設計にも応用できる考え方。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-24/news-4.html
+
+⑤ NY州、AIの学習データの概要公開を義務化(NY州公式)
+最初の期限は2027年1月1日。AI製と分かる来歴情報の付与も義務に。AIサービスを選ぶ際の比較材料になりそう。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-24/news-5.html
+
+一覧: https://cyneard2501-beep.github.io/claude-automation-tips/
