@@ -1,0 +1,45 @@
+📌 Claude高度自動化Tips(12/25)
+
+① 年末年始の連絡を、休み明けの朝までに仕分け【難易度: 中級】
+Coworkの予約実行+Skill。GmailとSlackを「今日返す」「今週中」などに分け、急ぎの返信は下書きまで。年内の準備がおすすめ。200件3時間→45分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-25/tip-1.html
+
+② 残業の上限チェックを自動化【難易度: 上級】
+Claude Codeで勤怠CSVを判定。見落としやすい「2〜6か月平均80時間」も確認し、「今月あと何時間か」を一覧に。100人分で月4時間→40分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-25/tip-2.html
+
+③ 作った人しか分からないExcelを解読【難易度: 中級〜上級】
+Claude for Excel+点検Skill。数式の途中の手入力や合計のもれを番地つきで指摘し、引き継ぎ用の仕様書まで。8時間→2時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-25/tip-3.html
+
+④ 補助金の公募要領を読み解き、工程表に【難易度: 上級】
+Projects+Skill+Research。対象かどうかをページ番号つきで判定し、締切から逆算。計画書の丸投げはせず、点検に使う。10時間→3時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-25/tip-4.html
+
+⑤ 社内研修の確認テストアプリ【難易度: 上級】
+SkillとArtifactsで、規程から問題を作り、採点、未受講者の確認、弱点の分析まで。1回7時間→2時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-25/tip-5.html
+-----MESSAGE-----
+📰 生成AI最新ニュース(12/25)
+
+① AIの「賢さの上限」を定める連邦機関を提案(TechCrunch)
+OpenAIのアルトマンCEOが米政府に要請。対象は最先端のAIだけで、具体策はまだない。競争の先頭にいる企業が自ら上限を求めた。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-25/news-1.html
+
+② 中国、レアアース輸出規制の拡大を検討(ロイター)
+米の半導体法案への対抗策とされ、全面禁止の案も。実行は未確認。AI向け半導体の供給や日本企業の調達に響く可能性。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-25/news-2.html
+
+③ Z.ai、GLM-5.4の重みを公開(OfficeChai)
+同じ層を2回通す「ループ型」で、メモリーを増やさず賢くする設計。大型モデル並みとの主張は、第三者の確認待ち。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-25/news-3.html
+
+④ AIのチームが分子の構造を解読(Google Research公式)
+20問中19問を第1候補で的中。検証役を外すと35%に低下。「確かめる仕組み」の大切さは事務の自動化にも通じる。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-25/news-4.html
+
+⑤ ノートPCで動くAI、最先端との差は平均11か月(Epoch AI)
+考える力は近づく一方、事実の知識は約28か月の差。手元の資料を渡して処理させる使い方が向く。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-25/news-5.html
+
+一覧: https://cyneard2501-beep.github.io/claude-automation-tips/
