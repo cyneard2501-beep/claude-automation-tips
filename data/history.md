@@ -9,3 +9,4 @@
 - 2026-12-23: Projects同士のメッセージ連携で見積・契約条件・与信の社内確認 / 定期実行+影響判定Skillで法改正の週次チェックと見直す書類の一覧 / Claude in Chromeでスプレッドシートの一覧をWebシステムへ入力し保存前に照合 / Claude Codeのサブエージェント2体で紙の申込書を二重入力・照合 / Artifactsで固定資産の棚卸アプリ+差異分析Skill
 - 2026-12-24: Claude Duetで依頼と約束の見張り番 / Cowork+Claude in Chromeでサイトごとの請求書・利用明細を回収し台帳化 / Claude Codeで報酬の支払調書の対象者洗い出しと下書き / Claude Motion+Skillで社内手続きの案内動画 / Artifactsでクレーム受付アプリ+再発防止報告書Skill
 - 2026-12-25: Coworkの予約実行+仕分けSkillで年末年始の連絡を休み明けに整理 / Claude Codeで勤怠CSVから残業の上限(36協定)チェック / Claude for Excel+点検Skillで属人化Excelの解読・点検・仕様書化 / Projects+要件チェックSkill+Researchで補助金の公募要領の読み解きと工程表 / Artifactsで社内研修の確認テストアプリ
+- 2026-12-26: Cowork+増減分析Skillで月次試算表の増減を仕訳までたどり報告コメント作成 / Claude Whiteboardsで業務フロー可視化から手順書・改善計画 / Claude Codeで価格改定の一括計算と取引先別の案内文 / 複数Googleアカウント連携で案件の添付書類をドライブと台帳に集約 / Artifactsで書類の保存期限・廃棄管理アプリ

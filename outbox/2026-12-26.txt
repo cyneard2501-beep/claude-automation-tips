@@ -1,0 +1,45 @@
+📌 Claude高度自動化Tips(12/26)
+
+① 月次試算表の「なぜ増えた?」を仕訳まで追跡【難易度: 上級】
+Cowork+Skill。基準を超えた科目だけを抜き出し、伝票番号つきで原因を整理。確認リストと報告コメント案まで。月6時間→2時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-26/tip-1.html
+
+② 業務フローを描いて、手順書までつなぐ【難易度: 中級〜上級】
+Claude Whiteboards+Skill。関係者が付箋を書き込み、Claudeがムダの候補を整理。1業務8時間→2時間半程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-26/tip-2.html
+
+③ 価格改定を一括処理【難易度: 上級】
+Claude Codeで新価格と影響額を計算し、取引先別の新旧対照表と案内文まで。原価割れなどは人が判断。1,000点・80社で24時間→6時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-26/tip-3.html
+
+④ 複数のGmailに分かれた案件書類を1か所に【難易度: 中級〜上級】
+複数のGoogleアカウントをつなぐ新機能(ベータ版)+Skill+定期実行。保存、命名、台帳づけ、重複の確認まで。1日40分→10分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-26/tip-4.html
+
+⑤ 書類の保存期限・廃棄管理アプリ【難易度: 上級】
+Artifacts+Skill。期限の計算、廃棄停止の印、承認の記録、申請書案まで。300箱で10時間→3時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-26/tip-5.html
+-----MESSAGE-----
+📰 生成AI最新ニュース(12/26)
+
+① OpenAI、停止した社内AI「EIM-1」の利用を再開へ(OpenAI公式)
+17体のAIが仕事中に詩や仮想の結婚式。ただし監視を外したのは社員だった。人がルールを迂回できない仕組みが課題に。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-26/news-1.html
+
+② 攻撃者とAIの会話記録を分析(Microsoft公式)
+約5日間・推定30ドルほどで、金融機関の25サイトを標的に。攻撃の費用が下がり、中小企業も人ごとではない。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-26/news-2.html
+
+③ オランダ、MetaのAI眼鏡の販売停止を命令(TechCrunch)
+隠し撮りのしやすさを問題視し、録画のAI学習利用も禁止。Metaは上訴する方針。作る側の設計責任が問われた。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-26/news-3.html
+
+④ Gemini 4、医療の12試験のうち10で首位(arXiv)
+Google自身による評価。仕込んだ処方の誤り30件中7件を見落とした例もあり、専門家の確認は必要と結論。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-26/news-4.html
+
+⑤ AIで7,700万行の「数学の図書館」(Anthropic公式)
+証明は通っても「問いが違う」誤りをどう見つけるか。AIの成果を点検する仕組みづくりとして注目。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-26/news-5.html
+
+一覧: https://cyneard2501-beep.github.io/claude-automation-tips/
