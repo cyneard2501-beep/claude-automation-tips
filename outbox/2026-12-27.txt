@@ -1,0 +1,45 @@
+📌 Claude高度自動化Tips(12/27)
+
+① 集計Excelを部門別に安全に分割・配布準備【難易度: 中級〜上級】
+Skill+Googleドライブ+Gmail。他部門のデータの混入を検査し、保存・配布台帳・案内メールの下書きまで。15部門で月2時間半→40分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-27/tip-1.html
+
+② 輸出書類の食い違いを提出前に発見【難易度: 上級】
+Projects+Skill。信用状の条件を1つずつ確認項目にし、原文を引用した照合表と訂正依頼の下書きを作成。1件60分→20分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-27/tip-2.html
+
+③ 求人サイトの数字を毎週集めて採用レポートに【難易度: 上級】
+Claude in Chrome+Skill+定期実行。用語と期間をそろえ、応募単価や変化の大きい求人を整理。週90分→20分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-27/tip-3.html
+
+④ 形式の違う相見積もりを同じ条件で比較【難易度: 上級】
+Claude Codeで単位・税・送料をそろえ、過去の単価とも比較。確認質問のメール文まで。5社・30品目で4時間→1時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-27/tip-4.html
+
+⑤ 社用車の予約・日報・アルコールチェック記録アプリ【難易度: 上級】
+Artifacts+Skill。予約の重なり防止、記録もれの一覧、月次CSVの保存まで。8台で月6時間→2時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-27/tip-5.html
+-----MESSAGE-----
+📰 生成AI最新ニュース(12/27)
+
+① 対話AI、反論されると安全な医療助言を撤回(Weill Cornell Medicine公式)
+最初は96%が安全、会話の最後は17%。調べた全AIで同じ傾向。社内規程の確認などでも、押すと答えが変わる点に注意。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-27/news-1.html
+
+② ソフトバンク、SB Energyの上場を保留(The Next Web)
+Bloombergの報道。OpenAI向け5,000億ドル計画の資金集めが焦点に。会社側は2028年の開業予定は変わらないと説明。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-27/news-2.html
+
+③ 公開AIモデルに「裏口」を1日で仕込めた(Quesma公式)
+訓練が初めての2人でも成功し、見抜くのは困難。モデルを誰が作り、誰が改造したかの確認が大切に。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-27/news-3.html
+
+④ インド、AIの法規制で意見募集(インド政府公式)
+AIエージェントが権限を超えて支払ったら誰の責任か。身元・権限・記録・承認・停止の安全策は、社内の点検表にも使える。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-27/news-4.html
+
+⑤ Tencent「Hy4.1 flash」の重みを公開(Tencent公式)
+パソコン操作の試験で74.9%を達成と発表。自社内で動かせる選択肢が増えるが、人の確認はまだ外せない。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-27/news-5.html
+
+一覧: https://cyneard2501-beep.github.io/claude-automation-tips/
