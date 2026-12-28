@@ -1,0 +1,45 @@
+📌 Claude高度自動化Tips(12/29)
+
+① インボイス登録番号の一括照合と控除割合の点検【難易度: 上級】
+Claude Code+国税庁の公表データ。失効や番号の誤り、10月からの80→70%の変更もれを発見。600社・3,000行で10時間→2時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-29/tip-1.html
+
+② 相手から戻った契約書の論点表と対案づくり【難易度: 上級】
+Claude for Word+交渉方針Skill。履歴のない変更も探し、対案を変更履歴で入力。修正40か所で5時間→90分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-29/tip-2.html
+
+③ 内部監査のサンプル抽出・証憑の突き合わせ【難易度: 上級】
+Cowork+監査手続Skill。根拠のファイル名とページ付きで調書を下書き。25件で8時間→2.5時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-29/tip-3.html
+
+④ 過去の議事録から「決定事項台帳」【難易度: 上級】
+ドライブ+Skill+定期実行。矛盾する決定と期限切れの宿題を毎週お知らせ。週60分→15分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-29/tip-4.html
+
+⑤ 贈答・慶弔の管理アプリ【難易度: 中級〜上級】
+Artifacts+Skill。お礼のもれを防ぎ、お礼状の案と来年の見直し案も用意。80件で9時間→2.5時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-29/tip-5.html
+-----MESSAGE-----
+📰 生成AI最新ニュース(12/29)
+
+① OpenAI、難問「BSD予想」の強い形もAIが証明と主張(The Decoder)
+弱い形の発表から6日後。査読はまだで、正しさは未確定。AIの速さに、人の確認が追いつかない時代に。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-29/news-1.html
+
+② トランプ氏、AI半導体の輸出規制法案の成立を容認(ABC News / Reuters)
+署名はしないが拒否もしない。NVIDIAのBlackwellなどの対中輸出を禁止へ。中国の対抗措置にも注意。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-29/news-2.html
+
+③ 北朝鮮のハッカーが米国の主要AIを悪用(TNW)
+WSJの調査報道。知人の映像を使うビデオ会議の詐欺で、被害は4億ドル超。会議中に「直し方」を案内されたら、いったん切る。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-29/news-3.html
+
+④ アント・グループ「Ling-3.3-flash」公開(Ant Ling公式)
+規模は同じまま、総合指標が30→41に。誤答の割合も34.7→20.8%に低下。社内で動かせるAIの選択肢が広がる。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-29/news-4.html
+
+⑤ 仏MistralのAI作業環境に不正侵入(SecurityWeek)
+顧客のコードやファイルが流出した可能性。通知は約7週間後。AIに渡す鍵と権限を、年末に見直したい。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-29/news-5.html
+
+一覧: https://cyneard2501-beep.github.io/claude-automation-tips/
