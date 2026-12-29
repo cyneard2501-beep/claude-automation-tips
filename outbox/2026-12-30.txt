@@ -1,0 +1,45 @@
+📌 Claude高度自動化Tips(12/30)
+
+① 給与支払報告書の提出前チェック【難易度: 上級】
+Claude Code+給与ソフトのCSV。提出先の振り分けともれを点検。1月から電子提出の基準が30枚以上に。150人分で6時間→1.5時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-30/tip-1.html
+
+② 発注サイトから注文を集めて納期回答の案【難易度: 上級】
+Claude in Chrome+受注Skill+Cowork。サイトは読むだけ、回答は人が行う。1日30件で90分→30分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-30/tip-2.html
+
+③ 経営会議資料の横断チェックと想定問答【難易度: 上級】
+Cowork+会議資料Skill。部門ごとの数字の食い違いを根拠のページつきで一覧に。120ページで7時間→2時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-30/tip-3.html
+
+④ チラシ・Web広告の表示チェック【難易度: 中級〜上級】
+Projects+Skill。「No.1」「通常価格の半額」などに根拠があるか確認。1枚60分→15〜20分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-30/tip-4.html
+
+⑤ 業務スキルマップのアプリ【難易度: 中級〜上級】
+Artifacts+アプリ内AI。1人しかできない仕事を見つけ、引き継ぎ計画の案まで。60業務で8時間→2.5時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-30/tip-5.html
+-----MESSAGE-----
+📰 生成AI最新ニュース(12/30)
+
+① Google、Gemini 4のコードを盗まれたと公表(Google公式)
+24〜25日に試験環境へ侵入。顧客データへの不正アクセスの形跡はなし。休暇中の備えと認証情報の管理を見直したい。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-30/news-1.html
+
+② AI研究者ら7人が「安全の基準を下げた」と宣誓供述(Reuters)
+米4州の裁判でOpenAIとAnthropicの内情を証言。両社は反論、内容は独自に確認されていない。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-30/news-2.html
+
+③ 中国、初の包括的なAI法を審議入り(Startup Fortune)
+全81条で「重要なAI」に特別な規定。全文は未公開で、罰則や海外企業の扱いは不明。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-30/news-3.html
+
+④ Anthropic、Claudeデスクトップ版の隠れた端末チェックを謝罪(The Decoder)
+個人向けの10%未満が対象で、データは削除へ。アプリを最新版に更新しておきたい。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-30/news-4.html
+
+⑤ AIがAIの中身を直接書き換えて修理(arXiv)
+壊れたモデルの性能を78%回復。賢くするのはまだ難しい。査読前の論文。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-30/news-5.html
+
+一覧: https://cyneard2501-beep.github.io/claude-automation-tips/
