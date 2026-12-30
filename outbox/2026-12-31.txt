@@ -1,0 +1,45 @@
+📌 Claude高度自動化Tips(12/31)
+
+① 法人カードの明細と領収書の照合【難易度: 上級】
+Claude Code+照合ルール。領収書のもれ、重複、経費精算との二重払いの疑いを一覧に。400行で8時間→2.5時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-31/tip-1.html
+
+② 協力会社の建設業許可の点検【難易度: 上級】
+Claude in Chrome+Skill。国交省のサイトで有効期間と業種を照会し、期限の近い会社を知らせる。50社で4時間→1時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-31/tip-2.html
+
+③ 労働条件通知書の記載もれチェック【難易度: 中級〜上級】
+Projects+Skill。2026年10月に増えたパート・有期の明示事項にも対応。30人分で5時間→1.5時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-31/tip-3.html
+
+④ 「振込先変更」メールの確認票づくり【難易度: 上級】
+Gmail+ドライブ+定期実行。偽メール詐欺に備え、毎朝拾って電話確認につなげる。1日30分→10分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-31/tip-4.html
+
+⑤ 月次決算の締めボード【難易度: 中級〜上級】
+Artifacts+アプリ内AI。順番待ちと遅れ、締めの日への影響が見える。進み具合の確認が月6時間→1.5時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2026-12-31/tip-5.html
+-----MESSAGE-----
+📰 生成AI最新ニュース(12/31)
+
+① Alibaba、画像AI「Qwen-Image-3.5」を公開(Qwen公式)
+100回以上直しても崩れないと主張(第三者の検証はまだ)。1枚の編集でArena 3位。商品画像の直しの費用が下がる可能性。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-31/news-1.html
+
+② 米下院、AI大手5社のトップを2月9日の公聴会に(TIME)
+アルトマン氏、アモデイ氏、マスク氏らが初めてそろう。米国のAI規制の方向を読む材料に。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-31/news-2.html
+
+③ 行き詰まったAIは危険な近道を選ぶか(arXiv)
+10モデルすべてで確認。禁止を明記すると17.3%→0.8%に減った。指示に「してはいけないこと」を書きたい。査読前の論文。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-31/news-3.html
+
+④ デジタル庁、「源内」で使う国産の基盤モデルを公募(デジタル庁)
+2027年度の利用に向け、評価テストで選ぶ。締め切りは1月27日。国産AIの本格利用への一歩。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-31/news-4.html
+
+⑤ シンガポール、Nvidia製サーバー576台の違法移転で起訴(TechCrunch)
+クラウド企業Megaspeedが対象で、約1億6,200万ドル相当。販売先の確認を求める動きが強まりそう。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2026-12-31/news-5.html
+
+一覧: https://cyneard2501-beep.github.io/claude-automation-tips/
