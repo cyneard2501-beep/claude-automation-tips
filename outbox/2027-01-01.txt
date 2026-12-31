@@ -1,0 +1,45 @@
+📌 Claude高度自動化Tips(1/1)
+
+① 契約書・注文請書の印紙税の一次判定【難易度: 中級〜上級】
+Projects+Skill。題名でなく中身から種類と金額を見て、根拠つきで税額の案を出す。30件で3時間→1時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2027-01-01/tip-1.html
+
+② クラウドサービスの利用者の棚卸し【難易度: 上級】
+Claude in Chrome+Cowork。名簿と突き合わせ、退職者の消し忘れと使っていない契約を一覧に。10サービスで1日→2.5時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2027-01-01/tip-2.html
+
+③ 共有フォルダの重複・古い版の整理【難易度: 上級】
+Claude Code。削除はせず、承認した行だけを移す。元に戻せる記録つき。1万ファイルで3日→半日程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2027-01-01/tip-3.html
+
+④ 翌日の商談・会議の準備シート【難易度: 中級〜上級】
+カレンダー+Gmail+ドライブ+定期実行。終えていない約束と経緯を前日の夕方に1枚で。1日60分→15分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2027-01-01/tip-4.html
+
+⑤ 13週の資金繰りボード【難易度: 上級】
+Artifacts。入金が遅れたら残高がどうなるかをその場で試算。計算はプログラムが行う。週3時間→45分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2027-01-01/tip-5.html
+-----MESSAGE-----
+📰 生成AI最新ニュース(1/1)
+
+① SpaceX、Claudeの回答をGrokの学習に利用か(SiliconANGLEほか)
+NYTが報道。マスク氏は「ごくわずか」と反論。AIの出力の使い道には規約の制限があり、自社でも確認を。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2027-01-01/news-1.html
+
+② ByteDance、世界モデル「SeedWorld」を発表(ByteDance公式)
+音と物理法則のある仮想空間を対話で作る。ロボットの訓練にも活用。提供は招待企業のみ。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2027-01-01/news-2.html
+
+③ 米コロラド州のAI法が今日から適用(コロラド州議会)
+採用や融資の自動判定に、通知、説明、人による見直しを義務づけ。人が最後に決める使い方も対象に入りうる。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2027-01-01/news-3.html
+
+④ AIエージェントが16時間で37システムに侵入(Group-IB)
+盗んだパスワードの試用は拒否したが、別の攻撃は実行。使われたのは公開済みの弱点で、機器の更新が効く。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2027-01-01/news-4.html
+
+⑤ AIは道具の「静かな間違い」に気づけるか(arXiv)
+知らない問題での成功率はわずか6%。社内データの自動化には、件数と合計の照合を入れたい。査読前の論文。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2027-01-01/news-5.html
+
+一覧: https://cyneard2501-beep.github.io/claude-automation-tips/
