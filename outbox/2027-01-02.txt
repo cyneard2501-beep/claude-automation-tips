@@ -1,0 +1,45 @@
+📌 Claude高度自動化Tips(1/2)
+
+① 発注書と支払いを「取適法」に沿って毎月点検【難易度: 上級】
+Cowork+Skill+定期実行。必須項目のもれと、受け取りから支払いまでの日数を1件ずつ確認。100件で1日→2時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2027-01-02/tip-1.html
+
+② 出荷実績から発注点を計算し直す【難易度: 上級】
+Claude Code。欠品の恐れと動いていない在庫も一覧に。翌月からはCSVの入れ替えだけ。1,000品目で3日→半日程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2027-01-02/tip-2.html
+
+③ 妊娠・出産の申し出から育休までの個別案内【難易度: 中級〜上級】
+Projects+Skill+カレンダー。案内、意向の確認書、期限一覧をまとめて作成。1人分で2時間→30分程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2027-01-02/tip-3.html
+
+④ 地図・求人サイトに載る会社情報のずれを発見【難易度: 中級〜上級】
+Claude in Chrome+定期実行。見るだけで書き換えはしない。5拠点×8サイトで半日→1時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2027-01-02/tip-4.html
+
+⑤ セミナー運営ボード【難易度: 上級】
+Artifacts+Gmail。申し込みの集計、当日の受付、お礼メールの下書きを1画面で。50人の会1回で8時間→3時間程度。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/tips/2027-01-02/tip-5.html
+-----MESSAGE-----
+📰 生成AI最新ニュース(1/2)
+
+① 米政府機関、暗号の移行を急ぐよう要請(米NSAほか)
+AIの発見を受け、広く使われるP-256も対象に。攻撃に使えるかは非公表。まずはブラウザなどの更新を。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2027-01-02/news-1.html
+
+② OpenAI、AIが書いた数学論文55本を公開(Interesting Engineeringほか)
+リーマン予想の一般化などの証明を主張。数学者も見慣れない手法で、正しさの確認はこれから。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2027-01-02/news-2.html
+
+③ SpaceXのAI部門、「Grok 5」ベータ版を公開(SpaceXSI公式)
+第三者の総合評価で約25点上昇し、長い事務作業の評価では首位。総合の首位はClaude Opus 5.6。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2027-01-02/news-3.html
+
+④ OpenAIとAnthropic、利用者のデータを意図せず送信(The Decoderほか)
+OpenAIはコードの差分、Anthropicはチャットの題名など。修正済みと説明。アプリの更新と再起動を。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2027-01-02/news-4.html
+
+⑤ 4人が60日で2.66兆パラメータのモデルを学習(River AI公式)
+「River-1-Base」の重みを公開。計算費用は約750万ドル。性能は自社の発表で、第三者の評価はこれから。
+▶ https://cyneard2501-beep.github.io/claude-automation-tips/news/2027-01-02/news-5.html
+
+一覧: https://cyneard2501-beep.github.io/claude-automation-tips/
